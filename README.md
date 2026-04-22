@@ -10,9 +10,7 @@ Upload audio or paste a transcript, then run an AI pipeline that:
 
 ## Screenshots
 
-![Landing Page](./assets/landing-page.png)
-
-![Features](./assets/features.png)
+![Full Page](./assets/fullpage.png)
 
 ## Why this project
 
